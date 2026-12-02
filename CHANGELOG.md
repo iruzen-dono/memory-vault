@@ -4,6 +4,18 @@ All notable changes to this project are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.1]
+
+### Fixed
+
+- The `all` extra pointed at `memory-vault[vault,tui]`, which is **another
+  project on PyPI**: `pip install "hermes-memory-vault[all]"` resolved
+  `memory-vault==0.1.2` and then failed with "does not have an extra named
+  `tui`". It now self-references `hermes-memory-vault[vault,tui]`.
+- The README's Quick start and the TUI error message told users to
+  `pip install memory-vault[...]` — the third-party distribution — instead of
+  `hermes-memory-vault[...]`.
+
 ## [0.2.0]
 
 First public release. Published to PyPI as **`hermes-memory-vault`**, because the

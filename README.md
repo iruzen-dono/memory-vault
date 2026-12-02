@@ -154,8 +154,8 @@ bot.hermes-memory/
 ### 1. Install
 
 ```bash
-pip install "memory-vault[tui]"   # with TUI
-pip install "memory-vault"        # CLI only (lighter)
+pip install "hermes-memory-vault[tui]"   # with TUI
+pip install "hermes-memory-vault"        # CLI only (lighter)
 ```
 
 ### 2. Browse sessions

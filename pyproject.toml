@@ -7,7 +7,7 @@ where = ["src"]
 
 [project]
 name = "hermes-memory-vault"
-version = "0.2.0"
+version = "0.2.1"
 description = "Portable Context Protocol — package AI agent sessions into portable .hermes-memory packs"
 readme = "README.md"
 authors = [
@@ -44,7 +44,7 @@ vault = [
 tui = [
     "textual>=2.0,<3.0",
 ]
-all = ["memory-vault[vault,tui]"]
+all = ["hermes-memory-vault[vault,tui]"]
 
 [project.urls]
 Homepage = "https://github.com/iruzen-dono/memory-vault"

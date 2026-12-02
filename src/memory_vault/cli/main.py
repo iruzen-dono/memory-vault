@@ -766,13 +766,13 @@ def browse(
 ):
     """Launch interactive TUI to browse sessions or packs.
 
-    Requires the [tui] extra: pip install 'memory-vault[tui]'
+    Requires the [tui] extra: pip install 'hermes-memory-vault[tui]'
     """
     try:
         from memory_vault.core.tui import browse as tui_browse
         tui_browse(mode=mode, directory=path)
     except ImportError:
-        typer.echo("❌ TUI extra not installed. Run: pip install 'memory-vault[tui]'", err=True)
+        typer.echo("❌ TUI extra not installed. Run: pip install 'hermes-memory-vault[tui]'", err=True)
         raise typer.Exit(1)
 
 
